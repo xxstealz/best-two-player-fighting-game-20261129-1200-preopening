@@ -1,0 +1,26 @@
+/* CINDERFALL DUEL — page chrome. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14101c; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f0ead8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { padding: 12px; text-align: center; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 3px solid #3a2f45;
+  border-radius: 10px;
+  background: #1b2340;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+.hint {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #b8aec4;
+}
